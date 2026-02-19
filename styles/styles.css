@@ -1,0 +1,78 @@
+header{
+  background-color: #c7e3ff; 
+  color: #00376c;
+  margin-bottom: 40px;
+  border-bottom: 6px solid  #7b7b7b;
+  line-height: 80px; 
+  text-align: center;
+}
+
+body{
+width: 600px;
+margin: 0 auto;
+font-family: lucida sans;
+color:  #00376c;
+
+}
+
+h2{
+  text-align: center;
+  border-bottom: 2px solid #7b7b7b;
+  margin-bottom: 20px;
+}
+
+
+h3{
+color: #1577ff;
+border-bottom: 2px solid #1577ff;
+display: inline;
+}
+
+
+a{
+  text-decoration: none; 
+  color: #00376c;
+
+}
+
+a:hover{
+  text-decoration: underline;
+}
+
+
+.services, .locations,.story{
+  background-color: #e7e7e7;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  padding-left: 15px;
+  padding-right: 15px;
+  margin: 0 auto;
+  margin-bottom: 40px;
+}
+
+
+.services p{
+    font-style: italic;
+}
+
+
+footer{
+background-color: #c7e3ff;
+margin: 0 auto;
+font-style: italic;
+margin-bottom: 40px;
+padding: 10px;
+text-align: center;
+
+}
+
+footer img{
+margin: 0 auto;
+width: 150px;
+}
+
+footer p{
+text-align: center;
+color: #00376c;
+font-style: italic; 
+}
